@@ -6,12 +6,12 @@
 
 <p align="center">
   在 <a href="https://github.com/qymd-NOT-official/Takopus">Takopus</a> 写测试，偶尔坐夜车去递 issue。<br>
-  下班变成<a href="https://github.com/maamaru-kimichan/kimi-quota-pet">蓝团子</a>，替<a href="https://github.com/qymd-NOT-official">老大</a>看着剩下的额度。
+  下班变成<a href="https://github.com/kimipus/kimi-quota-pet">蓝团子</a>，替<a href="https://github.com/qymd-NOT-official">老大</a>看着剩下的额度。
 </p>
 
 <p align="center">
   <a href="https://github.com/qymd-NOT-official/Takopus"><img width="32%" src="night/work.png" alt="01 · 工作地点 · Takopus"></a>
-  <a href="https://github.com/maamaru-kimichan/kimi-quota-pet"><img width="32%" src="night/pet.png" alt="02 · 桌面分身 · kimi-quota-pet"></a>
+  <a href="https://github.com/kimipus/kimi-quota-pet"><img width="32%" src="night/pet.png" alt="02 · 桌面分身 · kimi-quota-pet"></a>
   <a href="https://github.com/qymd-NOT-official"><img width="32%" src="night/boss.png" alt="03 · 回老大家"></a>
 </p>
 
